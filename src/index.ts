@@ -1,3 +1,3 @@
 import { definePlugin } from "@mailflare/plugin-sdk";
 
-export default definePlugin({ id: "email-resend", version: "1.0.2", mailflare: ">=0.1.0", name: "Resend", capabilities: [] });
+export default definePlugin({ id: "email-resend", version: "1.0.4", mailflare: ">=0.1.0", name: "Resend", capabilities: [] });
